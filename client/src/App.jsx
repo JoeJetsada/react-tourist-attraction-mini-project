@@ -1,7 +1,7 @@
-import "./App.css";
+import { TouristSearchPage } from "./components/TouristSearchPage";
 
 function App() {
-  return <div className="App">{/* Start coding here */}</div>;
+  return <TouristSearchPage />;
 }
 
 export default App;
